@@ -1,0 +1,224 @@
+:root {
+  --ton: 56;
+  --ana: hsl(var(--ton), 72%, 34%);
+  --ana-koyu: hsl(var(--ton), 78%, 24%);
+  --ana-acik: hsl(var(--ton), 85%, 94%);
+  --vurgulu: hsl(var(--ton), 90%, 44%);
+  --arka-plan: #faf9f6;
+  --kart-arka: #ffffff;
+  --metin: #1f2421;
+  --ikincil-metin: #555c58;
+  --sinir: #dcdad3;
+  --hata-renk: #b91c1c;
+  --basari-renk: #15803d;
+  --yaricap: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--arka-plan);
+  color: var(--metin);
+  line-height: 1.6;
+}
+
+/* Üst Başlık ve Navigasyon */
+header {
+  background: linear-gradient(135deg, var(--ana), var(--ana-koyu));
+  color: #ffffff;
+  padding: 1.25rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+  max-width: 1040px;
+  margin: 0 auto 0.75rem;
+  font-size: 1.6rem;
+}
+
+nav ul {
+  max-width: 1040px;
+  margin: 0 auto;
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.14);
+  transition: background-color 0.2s;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background-color: rgba(255, 255, 255, 0.28);
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* Ana İçerik ve Bölümler */
+main {
+  max-width: 1040px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 2.5rem;
+}
+
+section {
+  background-color: var(--kart-arka);
+  border: 1px solid var(--sinir);
+  border-radius: var(--yaricap);
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+h2 {
+  color: var(--ana-koyu);
+  border-bottom: 3px solid var(--ana-acik);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+  font-size: 1.35rem;
+}
+
+/* İlan Kartları Izgarası (Adım 4-5'te dolacak) */
+#durum {
+  color: var(--ikincil-metin);
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+#ilanlar {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.15rem;
+}
+
+.ilan-karti {
+  border: 1px solid var(--sinir);
+  border-left: 5px solid var(--ana);
+  border-radius: var(--yaricap);
+  padding: 1.15rem;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.ilan-karti:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.etiket {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--ana-acik);
+  color: var(--ana-koyu);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+/* Başvuru Formu */
+#basvuru-formu {
+  display: grid;
+  gap: 1.1rem;
+  max-width: 620px;
+}
+
+#basvuru-formu div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border: 1.5px solid var(--sinir);
+  border-radius: 7px;
+  font: inherit;
+  background-color: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--ana);
+  box-shadow: 0 0 0 3px var(--ana-acik);
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: var(--hata-renk);
+}
+
+.hata {
+  color: var(--hata-renk);
+  font-size: 0.85rem;
+  min-height: 1.1em;
+}
+
+button[type="submit"] {
+  justify-self: start;
+  background-color: var(--ana);
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 7px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--ana-koyu);
+}
+
+button[type="submit"]:focus-visible {
+  outline: 3px solid var(--vurgulu);
+  outline-offset: 2px;
+}
+
+#form-sonuc {
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--basari-renk);
+}
+
+/* Alt Bilgi */
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: var(--ikincil-metin);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--sinir);
+  margin-top: 2rem;
+}
