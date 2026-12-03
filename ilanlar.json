@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "baslik": "Frontend Stajyeri",
+    "sirket": "Anadolu Yazılım A.Ş.",
+    "konum": "İstanbul / Hibrit",
+    "tur": "Staj",
+    "sonTarih": "2026-12-20",
+    "aciklama": "HTML5, CSS3 ve modern JavaScript kullanarak kullanıcı arayüzü geliştirme süreçlerine destek olacak takım arkadaşı arıyoruz."
+  },
+  {
+    "id": 2,
+    "baslik": "Backend Stajyeri",
+    "sirket": "BulutTek Bilişim",
+    "konum": "Ankara / Uzaktan",
+    "tur": "Staj",
+    "sonTarih": "2026-12-25",
+    "aciklama": "RESTful API geliştirme ve veritabanı tasarımı konularında kendini geliştirmek isteyen stajyerler aramaktayız."
+  },
+  {
+    "id": 3,
+    "baslik": "UI/UX Tasarım Stajyeri",
+    "sirket": "Piksel Stüdyo",
+    "konum": "İzmir / Ofis",
+    "tur": "Staj",
+    "sonTarih": "2026-12-18",
+    "aciklama": "Erişilebilirlik standartlarına uygun arayüz prototipleri ve tasarım sistemleri hazırlayacak stajyer arıyoruz."
+  },
+  {
+    "id": 4,
+    "baslik": "Junior Web Geliştirici",
+    "sirket": "Marmara Dijital",
+    "konum": "Sakarya / Hibrit",
+    "tur": "Tam Zamanlı",
+    "sonTarih": "2027-01-10",
+    "aciklama": "Kurumsal web uygulamalarının geliştirilmesi ve performans iyileştirmelerinde görev alacak mezun veya son sınıf adaylar."
+  }
+]

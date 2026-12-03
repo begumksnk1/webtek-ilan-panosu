@@ -221,4 +221,50 @@ footer {
   font-size: 0.9rem;
   border-top: 1px solid var(--sinir);
   margin-top: 2rem;
+}/* Arama ve Filtreleme Çubuğu */
+.filtre-cubugu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  background-color: var(--arka-plan);
+  padding: 0.85rem;
+  border-radius: 8px;
+  border: 1px solid var(--sinir);
+}
+
+.filtre-cubugu input,
+.filtre-cubugu select {
+  flex: 1 1 200px;
+}
+
+.ilan-karti h3 {
+  color: var(--ana-koyu);
+  font-size: 1.1rem;
+}
+
+.ilan-meta {
+  font-size: 0.88rem;
+  color: var(--ikincil-metin);
+  font-weight: 600;
+}
+
+.basvur-sec-btn {
+  margin-top: auto;
+  align-self: flex-start;
+  background-color: var(--ana-acik);
+  color: var(--ana-koyu);
+  border: 1px solid var(--ana);
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.basvur-sec-btn:hover {
+  background-color: var(--ana);
+  color: #ffffff;
 }

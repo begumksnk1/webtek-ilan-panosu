@@ -21,6 +21,17 @@
   <main>
     <section id="ilanlar-bolumu">
       <h2>Güncel İlanlar</h2>
+      <div class="filtre-cubugu">
+        <label for="arama-kutusu">İlan Ara:</label>
+        <input type="search" id="arama-kutusu" placeholder="Pozisyon, şirket veya şehir yazın...">
+
+        <label for="tur-filtresi">Çalışma Türü:</label>
+        <select id="tur-filtresi">
+          <option value="hepsi">Tümü</option>
+          <option value="Staj">Staj</option>
+          <option value="Tam Zamanlı">Tam Zamanlı</option>
+        </select>
+      </div>
       <p id="durum" role="status"></p>
       <ul id="ilanlar"></ul>
     </section>
@@ -82,5 +93,6 @@
   </footer>
 
   <script src="form.js" defer></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
