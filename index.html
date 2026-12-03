@@ -26,7 +26,53 @@
 
     <section id="basvuru-bolumu">
       <h2>Başvuru Formu</h2>
-      <!-- Adım 2'de buraya başvuru formu gelecek -->
+      <form id="basvuru-formu" novalidate>
+        <div>
+          <label for="ad-soyad">Ad Soyad *</label>
+          <input type="text" id="ad-soyad" name="adSoyad" required minlength="3">
+          <span class="hata" id="hata-ad-soyad" aria-live="polite"></span>
+        </div>
+
+        <div>
+          <label for="eposta">E-posta *</label>
+          <input type="email" id="eposta" name="eposta" required>
+          <span class="hata" id="hata-eposta" aria-live="polite"></span>
+        </div>
+
+        <div>
+          <label for="telefon">Telefon (05XX XXX XX XX) *</label>
+          <input type="tel" id="telefon" name="telefon" required placeholder="05XX XXX XX XX">
+          <span class="hata" id="hata-telefon" aria-live="polite"></span>
+        </div>
+
+        <div>
+          <label for="pozisyon">Başvurulan Pozisyon *</label>
+          <select id="pozisyon" name="pozisyon" required>
+            <option value="">Seçiniz...</option>
+            <option value="Frontend Stajyeri">Frontend Stajyeri</option>
+            <option value="Backend Stajyeri">Backend Stajyeri</option>
+            <option value="UI/UX Tasarım Stajyeri">UI/UX Tasarım Stajyeri</option>
+          </select>
+          <span class="hata" id="hata-pozisyon" aria-live="polite"></span>
+        </div>
+
+        <div>
+          <label for="on-yazi">Kısa Ön Yazı *</label>
+          <textarea id="on-yazi" name="onYazi" rows="4" required minlength="20"></textarea>
+          <span class="hata" id="hata-on-yazi" aria-live="polite"></span>
+        </div>
+
+        <div>
+          <label>
+            <input type="checkbox" id="kvkk" name="kvkk" required>
+            KVKK aydınlatma metnini okudum ve onaylıyorum. *
+          </label>
+          <span class="hata" id="hata-kvkk" aria-live="polite"></span>
+        </div>
+
+        <button type="submit">Başvuruyu Gönder</button>
+      </form>
+      <p id="form-sonuc" role="status"></p>
     </section>
   </main>
 
@@ -34,5 +80,6 @@
     <p>Begüm Kaşnak · 2026</p>
   </footer>
 
+  <script src="form.js" defer></script>
 </body>
 </html>
