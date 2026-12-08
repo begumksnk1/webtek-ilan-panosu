@@ -1,38 +1,102 @@
 [
   {
     "id": 1,
-    "baslik": "Frontend Stajyeri",
-    "sirket": "Anadolu Yazılım A.Ş.",
-    "konum": "İstanbul / Hibrit",
-    "tur": "Staj",
-    "sonTarih": "2026-12-20",
-    "aciklama": "HTML5, CSS3 ve modern JavaScript kullanarak kullanıcı arayüzü geliştirme süreçlerine destek olacak takım arkadaşı arıyoruz."
+    "pozisyon": "Ön Yüz Geliştirici Stajyer",
+    "firma": "Martı Yazılım",
+    "alan": "on-yuz",
+    "tur": "staj",
+    "sehir": "Sakarya",
+    "sonBasvuru": "2027-01-15",
+    "aciklama": "HTML, CSS ve JavaScript ile şirket içi panellerin arayüzünü geliştirecek yaz stajyeri."
   },
   {
     "id": 2,
-    "baslik": "Backend Stajyeri",
-    "sirket": "BulutTek Bilişim",
-    "konum": "Ankara / Uzaktan",
-    "tur": "Staj",
-    "sonTarih": "2026-12-25",
-    "aciklama": "RESTful API geliştirme ve veritabanı tasarımı konularında kendini geliştirmek isteyen stajyerler aramaktayız."
+    "pozisyon": "Arka Uç Geliştirici",
+    "firma": "Kervan Bulut",
+    "alan": "arka-uc",
+    "tur": "is",
+    "sehir": "İstanbul",
+    "sonBasvuru": "2026-12-31",
+    "aciklama": "REST servisleri yazacak, veritabanı tasarımına katkı verecek yeni mezun."
   },
   {
     "id": 3,
-    "baslik": "UI/UX Tasarım Stajyeri",
-    "sirket": "Piksel Stüdyo",
-    "konum": "İzmir / Ofis",
-    "tur": "Staj",
-    "sonTarih": "2026-12-18",
-    "aciklama": "Erişilebilirlik standartlarına uygun arayüz prototipleri ve tasarım sistemleri hazırlayacak stajyer arıyoruz."
+    "pozisyon": "Veri Analisti Stajyer",
+    "firma": "Ayva Analitik",
+    "alan": "veri",
+    "tur": "staj",
+    "sehir": "Ankara",
+    "sonBasvuru": "2027-02-01",
+    "aciklama": "Satış verilerini temizleyip tablolara ve grafiklere dönüştürecek stajyer."
   },
   {
     "id": 4,
-    "baslik": "Junior Web Geliştirici",
-    "sirket": "Marmara Dijital",
-    "konum": "Sakarya / Hibrit",
-    "tur": "Tam Zamanlı",
-    "sonTarih": "2027-01-10",
-    "aciklama": "Kurumsal web uygulamalarının geliştirilmesi ve performans iyileştirmelerinde görev alacak mezun veya son sınıf adaylar."
+    "pozisyon": "Sistem Yöneticisi Yardımcısı",
+    "firma": "Çınar Sistem",
+    "alan": "sistem",
+    "tur": "is",
+    "sehir": "Kocaeli",
+    "sonBasvuru": "2027-01-10",
+    "aciklama": "Linux sunucuların bakımı, yedekleme ve kullanıcı desteği."
+  },
+  {
+    "id": 5,
+    "pozisyon": "Web Arayüz Geliştirici",
+    "firma": "Lale Web Stüdyosu",
+    "alan": "on-yuz",
+    "tur": "is",
+    "sehir": "İzmir",
+    "sonBasvuru": "2027-01-20",
+    "aciklama": "Duyarlı tasarım ve erişilebilirlik konusunda deneyimli geliştirici aranıyor."
+  },
+  {
+    "id": 6,
+    "pozisyon": "Servis Geliştirici Stajyer",
+    "firma": "Pusula Teknoloji",
+    "alan": "arka-uc",
+    "tur": "staj",
+    "sehir": "Sakarya",
+    "sonBasvuru": "2027-02-15",
+    "aciklama": "Mobil uygulamanın kullandığı servislerin yazılması ve sınanması."
+  },
+  {
+    "id": 7,
+    "pozisyon": "Veri Mühendisi",
+    "firma": "Defne Veri Laboratuvarı",
+    "alan": "veri",
+    "tur": "is",
+    "sehir": "İstanbul",
+    "sonBasvuru": "2027-01-05",
+    "aciklama": "Veri hatlarının kurulması ve raporlama altyapısının bakımı."
+  },
+  {
+    "id": 8,
+    "pozisyon": "Ağ ve Sistem Stajyeri",
+    "firma": "Fener Ağ Hizmetleri",
+    "alan": "sistem",
+    "tur": "staj",
+    "sehir": "Bursa",
+    "sonBasvuru": "2027-01-25",
+    "aciklama": "Kampüs ağının izlenmesi, cihaz envanteri ve kullanıcı desteği."
+  },
+  {
+    "id": 9,
+    "pozisyon": "Erişilebilirlik ve UI Geliştirici",
+    "firma": "Marmara Dijital",
+    "alan": "on-yuz",
+    "tur": "is",
+    "sehir": "İstanbul",
+    "sonBasvuru": "2027-02-10",
+    "aciklama": "Anlamsal HTML ve modern CSS ile kurum içi arayüz bileşenlerini geliştirecek ekip arkadaşı."
+  },
+  {
+    "id": 10,
+    "pozisyon": "Bulut ve DevOps Stajyeri",
+    "firma": "Kuzey Bulut Teknolojileri",
+    "alan": "sistem",
+    "tur": "staj",
+    "sehir": "Sakarya",
+    "sonBasvuru": "2027-02-20",
+    "aciklama": "CI/CD süreçleri ve konteyner altyapılarının izlenmesinde görev alacak stajyer."
   }
 ]
